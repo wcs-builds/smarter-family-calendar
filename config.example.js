@@ -68,3 +68,19 @@
 		forceOn: false
 	}
 },
+
+// A kid's stocks next to the S&P 500.  quantity = shares owned, cost = dollars put in, cash = leftover cash.
+// The benchmark row shows what the same total would be worth in an S&P 500 fund bought at buyPrice.
+{
+	module: "MMM-KidStocks",
+	header: "Son's Stocks",
+	position: "top_right",
+	config: {
+		updateInterval: 5 * 60 * 1000,
+		stocks: [
+			{ symbol: "AAPL", quantity: 0.1, cost: 20, cash: 0 },
+			{ symbol: "MSFT", quantity: 0.05, cost: 20, cash: 0 }
+		],
+		benchmark: { symbol: "VOO", label: "S&P 500", buyPrice: 500.00 }
+	}
+},

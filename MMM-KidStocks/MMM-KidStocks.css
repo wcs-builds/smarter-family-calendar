@@ -1,0 +1,19 @@
+.ks-table { border-collapse: collapse; margin-left: auto; }
+.ks-table td { padding: 2px 0 2px 18px; }
+.ks-table td.ks-name { padding-left: 0; text-align: left; }
+.ks-num { text-align: right; }
+.ks-head { color: #999; font-size: 0.8em; }
+.ks-total td { border-top: 1px solid #666; padding-top: 4px; }
+.ks-up { color: #5cd65c; }
+.ks-down { color: #ff6b6b; }
+.ks-flat { color: #999; }
+.ks-spark { margin-left: 0.4em; vertical-align: middle; }
+.ks-bench td { color: #888; padding-top: 4px; }
+.ks-bench .ks-up, .ks-bench .ks-down { opacity: 0.75; }
+.ks-bench td { font-style: italic; }
+
+.ks-table td.ks-name { position: relative; min-width: 10.5em; }
+.ks-spark { position: absolute; left: 5em; top: 50%; transform: translateY(-50%); margin-left: 0; }
+.ks-head-spark { position: absolute; left: 5em; }
+.ks-table td.ks-name { min-width: 9em; }
+.ks-table td.ks-num { padding-left: 1.4em; }

@@ -10,7 +10,7 @@ Custom modules for a family wall calendar built on a Raspberry Pi 5 and [MagicMi
 | `MMM-PhotoFrame` | Full-screen slideshow during set hours from a public iCloud Shared Album, resized to 1920x1080.  A press on the TV remote (HDMI-CEC) brings the calendar back for 10 minutes. |
 | `MMM-TempColors` | Colors temperatures (purple below 30° up to red above 90°), humidity and weather icons. |
 | `MMM-GoogleTasks-patched` | A patched build of [spydersoft-consulting/MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) (MIT): one panel per list, finished chores struck through with the day they were done, a Monday reset, and an ALL DONE! banner. |
-| `MMM-KidStocks` | Back end only so far: prices and a year of weekly history from Yahoo, P/E from Finviz, S&P 500 P/E from multpl.com. |
+| `MMM-KidStocks` | A kid's real holdings with cost basis, gain or loss, P/E and a 12-month sparkline, plus the same money in the S&P 500 for comparison.  Prices from Yahoo, P/E from Finviz, S&P 500 P/E from multpl.com. |
 | `config.example.js` | Example config blocks for all of the above. |
 
 ## Install
