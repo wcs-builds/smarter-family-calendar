@@ -1,0 +1,7 @@
+.pb-hidden { display: none; }
+.pb-overlay {
+  position: fixed; inset: 0; z-index: 99999; background: #000;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; padding: 5vw; gap: 4vh;
+}
+.pb-line { font-size: 7vw; font-weight: 800; line-height: 1.2; color: #fff; }
